@@ -1,1 +1,5 @@
-IyBEZXRla3RpZiBLYW1wdW5nIOKAlCBTZW11YSBMaW5rCgpIYWxhbWFuIGxpbmsgcmVzbWkgRGV0ZWt0aWYgS2FtcHVuZyAoS2FzdXMgUmVjZWggYmVyc2FtYSBCYW5nIFNpYXNhdCk6IHNhdHUgcGludHUga2UgWW91VHViZSwgSW5zdGFncmFtLCBkYW4gVGlrVG9rIHJlc21pLgoKRGl0ZXJiaXRrYW4gbWVtYWthaSBHaXRIdWIgUGFnZXMgZGFyaSByZXBvIGluaS4K
+# Detektif Kampung — Semua Link
+
+Halaman link resmi Detektif Kampung (Kasus Receh bersama Bang Siasat): satu pintu ke YouTube, Instagram, dan TikTok resmi.
+
+Diterbitkan memakai GitHub Pages dari repo ini.
